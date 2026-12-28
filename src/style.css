@@ -1,5 +1,5 @@
 @font-face{font-family:"Optician Sans";src:url(/fonts/optician-sans.woff2) format("woff2");font-display:swap}
-:root{color-scheme:only light;--bg:#f0e3dd url(/grain.png) 0 0/320px;--ink:#26060f;--soft:#76565a;--orange:#c63d0c;--side:clamp(18px,7.8vw,150px);--row:clamp(72px,10.5vw,176px);--gap:clamp(14px,1.9vw,30px)}
+:root{color-scheme:only light;--bg:#f0e3dd url(/grain.png) 0 0/360px;--ink:#26060f;--soft:#76565a;--orange:#c63d0c;--side:clamp(18px,7.8vw,150px);--row:clamp(72px,10.5vw,176px);--gap:clamp(14px,1.9vw,30px)}
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 stolzl,"Jost","Century Gothic",Arial,sans-serif;overflow-x:clip}
 h1,h2,h3,nav,.l{font-family:"Optician Sans",stolzl,Arial,sans-serif;font-weight:400;text-transform:uppercase;margin:0}
