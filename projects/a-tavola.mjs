@@ -8,7 +8,7 @@ export default {
     'A Tavola is a vibrant, laid-back Italian bar in the Algarve, Portugal, focused on bringing people together through food and community.',
     'The challenge was to create a playful, hand-drawn look that still felt cohesive and professional, balancing whimsy with modern appeal.',
   ],
-  credits: [['Design', 'StudiOh!'], ['Photography', 'StudiOh!']],
+  credits: [['Design', 'Studioh!'], ['Photography', 'Studioh!']],
   // c = grid columns (start/end, 12 columns), r = crop ratio, p = crop position
   rows: [
     [{ img: 'https://cdn.prod.website-files.com/697a3f6070575691fa3f4bad/697ba038307ab54faa7cc096_atavola-003.jpg', alt: 'The bar’s street front with an orange and white striped awning reading Bar A Tavola', c: '1/13', r: '1641/1109', first: true }],
